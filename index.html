@@ -288,22 +288,12 @@
     <footer></footer>
 
     <script>
-        /* ================================================================
-           ADD YOUR PHOTOS HERE
-           ================================================================
-           Each photo is one line: { src: "photos/1.jpg" }
-           Put your images in a folder called "photos" next to this file.
-           ================================================================ */
         const PHOTOS = [
-            { src: "https://drive.google.com/uc?export=view&id=1q7lmB8QinTlCRjsXbjsGa1HiD4aO2DYo" },
-            { src: "https://drive.google.com/uc?export=view&id=1CNA5-vjaYyJK0zcnZXeV8ugDcV_CHvUU" },
-            { src: "https://drive.google.com/uc?export=view&id=1CbMVUi7KrHk80iSS8Kay_f9klkidvqjy" },
-            { src: "https://drive.google.com/uc?export=view&id=1cKJlb_b6ES0hF4YirtNFFYS6o4XwHicG" }
+            { src: "https://lh3.googleusercontent.com/d/1q7lmB8QinTlCRjsXbjsGa1HiD4aO2DYo" },
+            { src: "https://lh3.googleusercontent.com/d/1CNA5-vjaYyJK0zcnZXeV8ugDcV_CHvUU" },
+            { src: "https://lh3.googleusercontent.com/d/1CbMVUi7KrHk80iSS8Kay_f9klkidvqjy" },
+            { src: "https://lh3.googleusercontent.com/d/1cKJlb_b6ES0hF4YirtNFFYS6o4XwHicG" }
         ];
-
-        /* ================================================================
-           Everything below builds the grid. You don't need to edit it.
-           ================================================================ */
 
         const gallery = document.getElementById('gallery');
         const lightbox = document.getElementById('lightbox');
@@ -357,7 +347,6 @@
                 lightboxImg.style.display = 'none';
             }
             
-            // Update counter (e.g., "3 of 25")
             lightboxCounter.textContent = (currentIndex + 1) + ' of ' + PHOTOS.length;
         }
 
